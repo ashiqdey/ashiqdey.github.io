@@ -1,13 +1,86 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset='UTF-8'> <meta name='theme-color' content='#444'> <meta name='aplication-name' content='Ashiq Dey - Portfolio'> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="keywords" content="ashiq dey ashiqdey ashique x byte lab profile portfolio"/> <meta name="description" content="Not just living to eat sleep and die, living to create history"/> <meta name="revised" content="Thursday, Nov 11th, 2018, 8:15 pm" /> <meta name="Classification" content="Authentication"> <meta name="author" content="Ashiq Dey, ashiqdey@xbytelab.com"> <meta name="designer" content="Ashiq Dey"> <meta name="copyright" content="X Byte Lab"> <meta name="owner" content="X Byte Lab"> <meta name="url" content="https://xbytelab.com/ashiqdey"> <meta name="rating" content="General"> <meta name="og:title" content="Ashiq Dey - Portfolio"/> <meta name="og:type" content="Portfolio"/> <meta name="og:url" content="https://xbytelab.com/ashiqdey"/> <meta name="og:image" content="https://xbytelab.com/ashiqdey/img/credit_dp.jpg"/> <meta name="og:site_name" content="Ashiq Dey - Portfolio"/> <meta name="og:description" content="..."/> <meta name="og:country-name" content="India"/> <meta http-equiv="X-UA-Compatible" content="chrome=1"> <link rel="shortcut icon" type="image/ico" href="https://xbytelab.com/cdn/favicon.ico" /> <link rel="shortcut icon" href="https://xbytelab.com/cdn/logo.png"> <title>Ashiq Dey</title>
-
-<style class="cp-pen-styles">
-* { margin: 0; padding: 0; -webkit-font-smoothing: antialiased; } *{box-sizing:border-box} html, body { height: 100%; margin: 0;padding:0; width: 100%; } body { font: 16px "Monaco", Inconsolata, monospace; color: #f8f8f8; background:#10111b; height: 100%; width:100%; overflow:hidden; margin:0; padding:0; position:relative; } .terminal_holder{ height: 100%; width:100%; overflow:hidden; position:fixed; top:0;left:0; } .terminal{ position: absolute; left: 50%; top: 45%; transform:translate(-50%,-50%); width:100%; max-width: 350px; height:80px; padding-left:20px; } .dollar{ margin-top:10px; display:inline-block; } .dollar:before { content: '$'; color: #00BCD4; } .but{ cursor:pointer; padding: 20px; border:none; width:100%; text-align: center; text-decoration: none; border-radius: 40px; font-family: arial; text-transform: uppercase; font-size: 15px; color:#fff; } .but:hover{ background:#064de4 } .cta{ position: fixed; bottom: 0; left: 50%; width: 100%; max-width: 500px; transform: translateX(-50%); padding: 30px; } .flex{ display:flex; justify-content:space-between; } .m2>*{width:50%;} .ml15{margin-left:15px;} .mr15{margin-right:15px;} .mt20{margin-top:20px} .pl15{padding-left:10px;} .pr15{padding-right:10px;} .grey{background:#191c28;} .blue{background: #0695e4;} @media (min-width:500px){ .cta{display:flex;} .mt20{margin:0} .cta .flex{    width: 60%; padding-right: 20px;} .connect{width:40%} }
-</style>
-</head><body>
-
-<div class="terminal_holder"> <div class="terminal"> <span class="dollar"></span> Hi There, I'm Ashiq Dey <br> <span class="dollar"></span> Full Stack Developer <br> <span class="dollar"></span> And UI/UX strategist <br> <span class="dollar"></span> From India <br> </div> </div> <div class='cta'> <div class='flex m2'> <a href='https://xbytelab.com/web/' class=' pr15'> <button class='but grey'>WEB</button> </a> <a href='https://xbytelab.com/ui/' class=' pl15'> <button class='but grey'>UI/UX</button> </a> </div> <a href='https://www.linkedin.com/in/ashiqdey/' class=' connect'> <button class='but mt20 blue'>Let's connect</button> </a> </div>
-
-
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-<script>$.fn.typewriter=function(){return this.each(function(){var t=$(this),n=t.html(),s=0,e=0;t.html("");var i=function(){if("<"==n.substring(s,s+1)){var r=new RegExp(/<span class="instant"/),a=new RegExp(/<span class="clear"/);if(n.substring(s,n.length).match(r))s+=n.substring(s,n.length).indexOf("</span>")+7;else if(n.substring(s,n.length).match(a))e=s,s+=n.substring(s,n.length).indexOf("</span>")+7;else for(;">"!=n.substring(s,s+1);)s++}t.html(n.substring(e,s++)+(1&s?"_":"")),s>=n.length||setTimeout(i,100*Math.random())};i()}),this},$(".terminal").typewriter();</script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashiq Dey | Full-stack engineer</title>
+<meta name="description" content="Selected work by Ashiq Dey, a full-stack engineer building browser editors, PDF workflows and real-time applications.">
+<meta name="theme-color" content="#101311">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="identity" href="#main"><img alt="" src="mark.svg" width="32" height="32"> Ashiq Dey</a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero wrap">
+<div class="hero-copy">
+<p class="eyebrow"><span class="signal"></span> Full-stack engineer · India</p>
+<h1>I build apps that <em>edit, render<br class="wide"> and update live.</em></h1>
+<p class="intro">I’m Ashiq. I’ve been building web apps since 2019, from proposal editors and PDF previews to market simulators and smart-home controls.</p>
+<div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div>
+</div>
+<div class="stage" aria-label="Illustration of a browser editor and a PDF preview">
+<div class="stage-top"><span>APPLICATION VIEW</span><span>EDITOR / OUTPUT</span></div>
+<div class="board">
+<div class="mini-editor">
+<div class="mini-top"><span class="mini-icon">▤</span> Proposal editor</div>
+<div class="mini-tools" aria-hidden="true"><b>B</b><i>I</i><span>≡</span><span>☷</span></div>
+<div class="mini-doc"><small>PROJECT BRIEF</small><strong>Website refresh</strong><span class="bar"></span><span class="bar short"></span><div class="mini-block">Scope of work <span>01</span></div><div class="mini-block">Deliverables <span>02</span></div></div>
+</div>
+<div class="pdf"><div class="pdf-top">PDF preview</div><div class="sheet"><span class="sheet-mark">A</span><strong>Website<br>refresh</strong><span class="bar"></span><span class="bar short"></span><span class="sheet-foot">PROJECT BRIEF</span></div></div>
+</div>
+<div class="stage-foot">Illustrative interface <span>SAMPLE DATA</span></div>
+</div>
+</section>
+<div class="stack"><div class="wrap stack-inner"><span class="eyebrow">Tools I work with</span><ul><li>React</li><li>TypeScript</li><li>Node.js</li><li>Lexical</li><li>WebSockets</li><li>MQTT</li></ul></div></div>
+<section class="work" id="work">
+<div class="wrap">
+<p class="eyebrow">Portfolio</p><h2>Selected work</h2>
+<article class="feature">
+<div class="case-copy">
+<p class="eyebrow chip">Prospero · SaaS</p>
+<h3>Moving a live proposal editor from Draft.js to Lexical</h3>
+<p>The editor had to change without disrupting how people wrote and opened their proposals. I migrated it to Lexical, wrote the Draft.js-to-Lexical converter, and also worked on PDF rendering.</p>
+<dl><div><dt>My role</dt><dd>Editor migration and content conversion</dd></div><div><dt>Key constraint</dt><dd>Existing proposals still needed to open in the new editor</dd></div></dl>
+<a class="text-link" href="https://goprospero.com/features/editor/">See the Prospero editor</a>
+</div>
+<div class="lab">
+<p class="eyebrow">Interactive example</p>
+<h4>One document, two formats</h4>
+<p>Switch between a simplified Draft.js block and the same heading represented as a Lexical node.</p>
+<div class="switch" aria-label="Select data format"><button type="button" data-mode="draft" aria-pressed="true">Draft.js</button><button type="button" data-mode="lexical" aria-pressed="false">Lexical</button></div>
+<pre id="format" aria-live="polite"><code>{
+  "key": "brief",
+  "text": "Website refresh",
+  "type": "header-two"
+}</code></pre>
+<div class="output"><span>Same heading</span><strong>Website refresh</strong></div>
+<p class="note">Illustrative data, not Prospero code or customer content.</p>
+</div>
+</article>
+<div class="case-grid">
+<article class="case market">
+<div class="case-art" aria-hidden="true">
+<svg viewBox="0 0 420 140" preserveAspectRatio="none"><defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#7af4b6" stop-opacity=".37"/><stop offset="1" stop-color="#7af4b6" stop-opacity="0"/></linearGradient></defs><path d="M0 32h420M0 68h420M0 103h420" stroke="#354a3f"/><path d="M0 111L36 105 70 112 102 79 133 87 163 50 196 67 226 54 257 78 288 46 320 52 351 25 383 37 420 12V140H0Z" fill="url(#fill)"/><path d="M0 111L36 105 70 112 102 79 133 87 163 50 196 67 226 54 257 78 288 46 320 52 351 25 383 37 420 12" fill="none" stroke="#a5ffcc" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+<span>MARKET DATA · ILLUSTRATION</span>
+</div>
+<div class="case-body"><p class="eyebrow">Fintech · Real-time UI</p><h3>Stock &amp; crypto simulator</h3><p>Worked on a trading simulator with live market data and socket-driven updates. It’s a different UI problem from a document editor: prices can keep moving while someone is deciding what to do.</p></div>
+</article>
+<article class="case iot">
+<div class="case-art" aria-hidden="true"><div class="nodes"><span>Devices</span><b></b><span>MQTT</span><b></b><span>Web app</span></div><span>DEVICE STATE · ILLUSTRATION</span></div>
+<div class="case-body"><p class="eyebrow">IoT · Progressive web app</p><h3>Smart-home controls</h3><p>Worked on a smart-home PWA and simulator using MQTT. The simulator gave the project a way to represent device activity alongside the app used to control it.</p></div>
+</article>
+</div>
+</div>
+</section>
+<section id="services" class="services">
+<div class="wrap services-inner"><div><p class="eyebrow">Independent projects · X Byte Lab</p><h2>Need a developer for a specific project?</h2><p>I can take on a focused piece of an existing product or help build a new web app. I work across the interface and the API.</p></div>
+<ul><li><strong>Editor &amp; PDF work</strong><span>Migration planning, rendering bugs and layout fixes.</span></li><li><strong>Full-stack web apps</strong><span>React interfaces, Node.js APIs and responsive PWAs.</span></li><li><strong>Real-time features</strong><span>Live dashboards, WebSocket updates and MQTT integrations.</span></li></ul></div>
+</section>
+<section id="contact" class="wrap contact"><p class="eyebrow">Contact</p><h2>Let’s talk about your project.</h2><p>Message me about a remote engineering role, a contract or a project for X Byte Lab.</p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/ashiqdey/">Find me on LinkedIn</a><a class="button secondary" href="https://github.com/ashiqdey">View GitHub</a></div></section>
+</main><footer class="wrap footer"><span>Ashiq Dey</span><a href="#main">Back to top</a></footer>
 </body></html>
